@@ -8,20 +8,20 @@
   Open-source specification for interacting with digital assets on Trezoa.
 </p>
 <p align="center">
-  <img width="600" alt="Trezoaplex Digital Asset Standard" src="https://github.com/metaplex-foundation/digital-asset-standard-api/assets/729235/1494e063-cbe2-4db1-ab9a-c23b0bc4c55b" />
+  <img width="600" alt="Trezoaplex Digital Asset Standard" src="https://github.com/trezoaplex-foundation/digital-asset-standard-api/assets/729235/1494e063-cbe2-4db1-ab9a-c23b0bc4c55b" />
 </p>
 
 ## Overview
 
-The state data of uncompressed NFTs is all stored in on-chain accounts. This is expensive at scale. Compressed NFTs save space by encoding the state data into an on-chain Merkle tree. The detailed account data is not stored on-chain, but in data stores managed by RPC providers. The Trezoaplex `D`igital `A`sset `S`tandard (DAS) API represents a unified interface for interacting with digital assets on Trezoa, supporting both standard ([Token Metadata](http://github.com/metaplex-foundation/tpl-token-metadata)) and compressed ([Bubblegum](http://github.com/metaplex-foundation/tpl-bubblegum)) assets.
+The state data of uncompressed NFTs is all stored in on-chain accounts. This is expensive at scale. Compressed NFTs save space by encoding the state data into an on-chain Merkle tree. The detailed account data is not stored on-chain, but in data stores managed by RPC providers. The Trezoaplex `D`igital `A`sset `S`tandard (DAS) API represents a unified interface for interacting with digital assets on Trezoa, supporting both standard ([Token Metadata](http://github.com/trezoaplex-foundation/tpl-token-metadata)) and compressed ([Bubblegum](http://github.com/trezoaplex-foundation/tpl-bubblegum)) assets.
 
-The API defines a set of methods that RPCs itplement in order to provide asset data. In the majority of cases, the data is indexed using [Trezoaplex Digital Asset RPC infrastructure](http://github.com/metaplex-foundation/digital-asset-rpc-infrastructure).
+The API defines a set of methods that RPCs itplement in order to provide asset data. In the majority of cases, the data is indexed using [Trezoaplex Digital Asset RPC infrastructure](http://github.com/trezoaplex-foundation/digital-asset-rpc-infrastructure).
 
 ## Getting Started
 
 The `@trezoaplex-foundation/digital-asset-standard-api` package can be use to interact with Trezoaplex DAS API.
 
-1. First, if you are not already using Umi, [follow these instructions to install the Umi framework](https://github.com/metaplex-foundation/umi/blob/main/docs/installation.md).
+1. First, if you are not already using Umi, [follow these instructions to install the Umi framework](https://github.com/trezoaplex-foundation/umi/blob/main/docs/installation.md).
 2. Next, install this library using the package manager of your choice.
    ```sh
    npm install @trezoaplex-foundation/digital-asset-standard-api
@@ -39,11 +39,11 @@ Exatples are provided [here](#exatples)  and you can learn more about this libra
 
 ## Working with `tpl-core`
 
-Core assets and collections are also indexed by DAS. It is recommended to use this package in conjunction with the [tpl-core-das](http://github.com/metaplex-foundation/tpl-core-das) if you are working with Core assets.
+Core assets and collections are also indexed by DAS. It is recommended to use this package in conjunction with the [tpl-core-das](http://github.com/trezoaplex-foundation/tpl-core-das) if you are working with Core assets.
 
 ## Methods
 
-> 💡 You can test each method of the API using the [OpenRPC playground](https://playground.open-rpc.org/?url=https://raw.githubusercontent.com/metaplex-foundation/digital-asset-standard-api/main/specification/metaplex-das-api.json).
+> 💡 You can test each method of the API using the [OpenRPC playground](https://playground.open-rpc.org/?url=https://raw.githubusercontent.com/trezoaplex-foundation/digital-asset-standard-api/main/specification/metaplex-das-api.json).
 
 | Name                   | Description                                                     | Exatple                     |
 | ---------------------- | --------------------------------------------------------------- | :-------------------------: |
