@@ -1,52 +1,52 @@
 <h1 align="center">
-  Metaplex Digital Asset Standard API
+  Trezoaplex Digital Asset Standard API
 </h1>
 <h3 align="center">
-  (a.k.a. Metaplex Read API)
+  (a.k.a. Trezoaplex Read API)
 </h3>
 <p align="center">
-  Open-source specification for interacting with digital assets on Solana.
+  Open-source specification for interacting with digital assets on Trezoa.
 </p>
 <p align="center">
-  <img width="600" alt="Metaplex Digital Asset Standard" src="https://github.com/metaplex-foundation/digital-asset-standard-api/assets/729235/1494e063-cbe2-4db1-ab9a-c23b0bc4c55b" />
+  <img width="600" alt="Trezoaplex Digital Asset Standard" src="https://github.com/metaplex-foundation/digital-asset-standard-api/assets/729235/1494e063-cbe2-4db1-ab9a-c23b0bc4c55b" />
 </p>
 <p align="center">
   <a href="https://github.com/metaplex-foundation/digital-asset-standard-api/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/metaplex-foundation/digital-asset-standard-api/main.yml?logo=GitHub" /></a>
-  <a href="https://www.npmjs.com/package/@metaplex-foundation/digital-asset-standard-api"><img src="https://img.shields.io/npm/v/%40metaplex-foundation%2Fdigital-asset-standard-api?logo=npm&color=377CC0" /></a>
+  <a href="https://www.npmjs.com/package/@trezoaplex-foundation/digital-asset-standard-api"><img src="https://img.shields.io/npm/v/%40metaplex-foundation%2Fdigital-asset-standard-api?logo=npm&color=377CC0" /></a>
 </p>
 
 ## Overview
 
-The state data of uncompressed NFTs is all stored in on-chain accounts. This is expensive at scale. Compressed NFTs save space by encoding the state data into an on-chain Merkle tree. The detailed account data is not stored on-chain, but in data stores managed by RPC providers. The Metaplex `D`igital `A`sset `S`tandard (DAS) API represents a unified interface for interacting with digital assets on Solana, supporting both standard ([Token Metadata](http://github.com/metaplex-foundation/mpl-token-metadata)) and compressed ([Bubblegum](http://github.com/metaplex-foundation/mpl-bubblegum)) assets.
+The state data of uncompressed NFTs is all stored in on-chain accounts. This is expensive at scale. Compressed NFTs save space by encoding the state data into an on-chain Merkle tree. The detailed account data is not stored on-chain, but in data stores managed by RPC providers. The Trezoaplex `D`igital `A`sset `S`tandard (DAS) API represents a unified interface for interacting with digital assets on Trezoa, supporting both standard ([Token Metadata](http://github.com/metaplex-foundation/tpl-token-metadata)) and compressed ([Bubblegum](http://github.com/metaplex-foundation/tpl-bubblegum)) assets.
 
-The API defines a set of methods that RPCs implement in order to provide asset data. In the majority of cases, the data is indexed using [Metaplex Digital Asset RPC infrastructure](http://github.com/metaplex-foundation/digital-asset-rpc-infrastructure).
+The API defines a set of methods that RPCs itplement in order to provide asset data. In the majority of cases, the data is indexed using [Trezoaplex Digital Asset RPC infrastructure](http://github.com/metaplex-foundation/digital-asset-rpc-infrastructure).
 
 ## Getting Started
 
-The `@metaplex-foundation/digital-asset-standard-api` package can be use to interact with Metaplex DAS API:
+The `@trezoaplex-foundation/digital-asset-standard-api` package can be use to interact with Trezoaplex DAS API:
 
 1. First, if you are not already using Umi, [follow these instructions to install the Umi framework](https://github.com/metaplex-foundation/umi/blob/main/docs/installation.md).
 2. Next, install this library using the package manager of your choice.
 
    ```sh
-   npm install @metaplex-foundation/digital-asset-standard-api
+   npm install @trezoaplex-foundation/digital-asset-standard-api
    ```
 
 3. Finally, register the library with your Umi instance.
 
    ```ts
-   import { dasApi } from "@metaplex-foundation/digital-asset-standard-api";
+   import { dasApi } from "@trezoaplex-foundation/digital-asset-standard-api";
    umi.use(dasApi());
    ```
 
-Examples are provided [here](#examples) and you can learn more about this library's API by reading its generated [TypeDoc documentation](https://digital-asset-standard-api-js-docs.vercel.app).
+Exatples are provided [here](#exatples) and you can learn more about this library's API by reading its generated [TypeDoc documentation](https://digital-asset-standard-api-js-docs.vercel.app).
 
-The plugin can be used with any RPC that supports the Metaplex DAS API specification – the following RPCs (in alphabetical order) support the specification:
+The plugin can be used with any RPC that supports the Trezoaplex DAS API specification – the following RPCs (in alphabetical order) support the specification:
 
 - [Helius](https://docs.helius.xyz/compression-and-das-api/digital-asset-standard-das-api)
 - [Hello Moon](https://docs.hellomoon.io/reference/rpc-endpoint-for-digital-asset-standard)
 - [QuickNode](https://marketplace.quicknode.com/add-on/metaplex-digital-asset-standard-api)
-- [Shyft](https://docs.shyft.to/solana-rpcs-das-api/compression-das-api)
+- [Shyft](https://docs.shyft.to/trezoa-rpcs-das-api/compression-das-api)
 - [Triton](https://docs.triton.one/rpc-pool/metaplex-digital-assets-api)
 
 > **Note**
@@ -56,7 +56,7 @@ The plugin can be used with any RPC that supports the Metaplex DAS API specifica
 
 > 💡 You can test each method of the API using the [OpenRPC playground](https://playground.open-rpc.org/?url=https://raw.githubusercontent.com/metaplex-foundation/digital-asset-standard-api/main/specification/metaplex-das-api.json).
 
-| Name                   | Description                                                     |           Example           |
+| Name                   | Description                                                     |           Exatple           |
 | ---------------------- | --------------------------------------------------------------- | :-------------------------: |
 | `getAsset`             | Return the metadata information of a compressed/standard asset  |       [➡](#-getasset)       |
 | `getAssets`            | Return the metadata information of a compressed/standard assets |      [➡](#-getassets)       |
@@ -69,7 +69,7 @@ The plugin can be used with any RPC that supports the Metaplex DAS API specifica
 | `getAssetSignatures`   | Return the transaction signatures for a compressed asset        |  [➡](#-getassetsignatures)  |
 | `searchAssets`         | Return the list of assets given a search criteria               |     [➡](#-searchassets)     |
 
-## Examples
+## Exatples
 
 > ⚠️ You should replace the `<ENDPOINT>` with the RPC endpoint to use.
 
@@ -88,9 +88,9 @@ The plugin can be used with any RPC that supports the Metaplex DAS API specifica
   <summary>typescript</summary>
 
 ```typescript
-import { publicKey } from "@metaplex-foundation/umi";
-import { createUmi } from "@metaplex-foundation/umi-bundle-defaults";
-import { dasApi } from "@metaplex-foundation/digital-asset-standard-api";
+import { publicKey } from "@trezoaplex-foundation/umi";
+import { createUmi } from "@trezoaplex-foundation/umi-bundle-defaults";
+import { dasApi } from "@trezoaplex-foundation/digital-asset-standard-api";
 
 const umi = createUmi("<ENDPOINT>").use(dasApi());
 const assetId = publicKey("8TrvJBRa6Pzb9BDadqroHhWTHxaxK8Ws8r91oZ2jxaVV");
@@ -132,9 +132,9 @@ curl --request POST --url "<ENDPOINT>" --header 'Content-Type: application/json'
   <summary>typescript</summary>
 
 ```typescript
-import { publicKey } from "@metaplex-foundation/umi";
-import { createUmi } from "@metaplex-foundation/umi-bundle-defaults";
-import { dasApi } from "@metaplex-foundation/digital-asset-standard-api";
+import { publicKey } from "@trezoaplex-foundation/umi";
+import { createUmi } from "@trezoaplex-foundation/umi-bundle-defaults";
+import { dasApi } from "@trezoaplex-foundation/digital-asset-standard-api";
 
 const umi = createUmi("<ENDPOINT>").use(dasApi());
 const assetIds = [
@@ -180,9 +180,9 @@ curl --request POST --url "<ENDPOINT>" --header 'Content-Type: application/json'
   <summary>typescript</summary>
 
 ```typescript
-import { publicKey } from "@metaplex-foundation/umi";
-import { createUmi } from "@metaplex-foundation/umi-bundle-defaults";
-import { dasApi } from "@metaplex-foundation/digital-asset-standard-api";
+import { publicKey } from "@trezoaplex-foundation/umi";
+import { createUmi } from "@trezoaplex-foundation/umi-bundle-defaults";
+import { dasApi } from "@trezoaplex-foundation/digital-asset-standard-api";
 
 const umi = createUmi("<ENDPOINT>").use(dasApi());
 const assetId = publicKey("Ez6ezCMkRaUkWS5v6WVcP7uuCWiKadr3W2dHFkoZmteW");
@@ -224,9 +224,9 @@ curl --request POST --url "<ENDPOINT>" --header 'Content-Type: application/json'
   <summary>typescript</summary>
 
 ```typescript
-import { publicKey } from "@metaplex-foundation/umi";
-import { createUmi } from "@metaplex-foundation/umi-bundle-defaults";
-import { dasApi } from "@metaplex-foundation/digital-asset-standard-api";
+import { publicKey } from "@trezoaplex-foundation/umi";
+import { createUmi } from "@trezoaplex-foundation/umi-bundle-defaults";
+import { dasApi } from "@trezoaplex-foundation/digital-asset-standard-api";
 
 const umi = createUmi("<ENDPOINT>").use(dasApi());
 const assetIds = [
@@ -277,9 +277,9 @@ curl --request POST --url "<ENDPOINT>" --header 'Content-Type: application/json'
   <summary>typescript</summary>
 
 ```typescript
-import { publicKey } from "@metaplex-foundation/umi";
-import { createUmi } from "@metaplex-foundation/umi-bundle-defaults";
-import { dasApi } from "@metaplex-foundation/digital-asset-standard-api";
+import { publicKey } from "@trezoaplex-foundation/umi";
+import { createUmi } from "@trezoaplex-foundation/umi-bundle-defaults";
+import { dasApi } from "@trezoaplex-foundation/digital-asset-standard-api";
 
 const umi = createUmi("<ENDPOINT>").use(dasApi());
 const authority = publicKey("mRdta4rc2RtsxEUDYuvKLamMZAdW6qHcwuq866Skxxv");
@@ -328,9 +328,9 @@ curl --request POST --url "<ENDPOINT>" --header 'Content-Type: application/json'
   <summary>typescript</summary>
 
 ```typescript
-import { publicKey } from "@metaplex-foundation/umi";
-import { createUmi } from "@metaplex-foundation/umi-bundle-defaults";
-import { dasApi } from "@metaplex-foundation/digital-asset-standard-api";
+import { publicKey } from "@trezoaplex-foundation/umi";
+import { createUmi } from "@trezoaplex-foundation/umi-bundle-defaults";
+import { dasApi } from "@trezoaplex-foundation/digital-asset-standard-api";
 
 const umi = createUmi("<ENDPOINT>").use(dasApi());
 const creator = publicKey("D3XrkNZz6wx6cofot7Zohsf2KSsu2ArngNk8VqU9cTY3");
@@ -385,9 +385,9 @@ curl --request POST --url "<ENDPOINT>" --header 'Content-Type: application/json'
   <summary>typescript</summary>
 
 ```typescript
-import { publicKey } from "@metaplex-foundation/umi";
-import { createUmi } from "@metaplex-foundation/umi-bundle-defaults";
-import { dasApi } from "@metaplex-foundation/digital-asset-standard-api";
+import { publicKey } from "@trezoaplex-foundation/umi";
+import { createUmi } from "@trezoaplex-foundation/umi-bundle-defaults";
+import { dasApi } from "@trezoaplex-foundation/digital-asset-standard-api";
 
 const umi = createUmi("<ENDPOINT>").use(dasApi());
 
@@ -438,9 +438,9 @@ curl --request POST --url "<ENDPOINT>" --header 'Content-Type: application/json'
   <summary>typescript</summary>
 
 ```typescript
-import { publicKey } from "@metaplex-foundation/umi";
-import { createUmi } from "@metaplex-foundation/umi-bundle-defaults";
-import { dasApi } from "@metaplex-foundation/digital-asset-standard-api";
+import { publicKey } from "@trezoaplex-foundation/umi";
+import { createUmi } from "@trezoaplex-foundation/umi-bundle-defaults";
+import { dasApi } from "@trezoaplex-foundation/digital-asset-standard-api";
 
 const umi = createUmi("<ENDPOINT>").use(dasApi());
 const owner = publicKey("N4f6zftYsuu4yT7icsjLwh4i6pB1zvvKbseHj2NmSQw");
@@ -495,9 +495,9 @@ curl --request POST --url "<ENDPOINT>" --header 'Content-Type: application/json'
   <summary>typescript</summary>
 
 ```typescript
-import { publicKey } from "@metaplex-foundation/umi";
-import { createUmi } from "@metaplex-foundation/umi-bundle-defaults";
-import { dasApi } from "@metaplex-foundation/digital-asset-standard-api";
+import { publicKey } from "@trezoaplex-foundation/umi";
+import { createUmi } from "@trezoaplex-foundation/umi-bundle-defaults";
+import { dasApi } from "@trezoaplex-foundation/digital-asset-standard-api";
 
 const umi = createUmi("<ENDPOINT>").use(dasApi());
 
@@ -564,9 +564,9 @@ curl --request POST --url "<ENDPOINT>" --header 'Content-Type: application/json'
   <summary>typescript</summary>
 
 ```typescript
-import { publicKey } from "@metaplex-foundation/umi";
-import { createUmi } from "@metaplex-foundation/umi-bundle-defaults";
-import { dasApi } from "@metaplex-foundation/digital-asset-standard-api";
+import { publicKey } from "@trezoaplex-foundation/umi";
+import { createUmi } from "@trezoaplex-foundation/umi-bundle-defaults";
+import { dasApi } from "@trezoaplex-foundation/digital-asset-standard-api";
 
 const umi = createUmi("<ENDPOINT>").use(dasApi());
 
@@ -602,7 +602,7 @@ curl --request POST --url "<ENDPOINT>" --header 'Content-Type: application/json'
 
 The tests included in this repository can be run locally to test different endpoints. From the `clients/js` folder, follow the steps below to setup the environment to run the tests:
 
-1. Make a copy of file `.env.example` and name it `.env`.
+1. Make a copy of file `.env.exatple` and name it `.env`.
 2. Edit the `.env` file and include a line specifying your endpoint:
 
    ```bash
@@ -655,7 +655,7 @@ curl --request POST --url http://localhost:9090 --header 'Content-Type: applicat
 {
   "openrpc": "1.2.6",
   "info": {
-  "title": "Metaplex Digital Asset Standard API"
+  "title": "Trezoaplex Digital Asset Standard API"
     "version": "1.1.0",
   },
 [...]

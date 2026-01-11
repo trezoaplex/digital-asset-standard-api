@@ -2,7 +2,7 @@
   "openrpc": "1.2.6",
   "info": {
     "version": "1.1.0",
-    "title": "Metaplex Digital Asset Standard API"
+    "title": "Trezoaplex Digital Asset Standard API"
   },
   "methods": [
     {
@@ -491,7 +491,7 @@
               ]
             },
             "mint_extensions": true,
-            "mpl_core_info": {
+            "tpl_core_info": {
               "type": [
                 "object",
                 "null"
@@ -1076,7 +1076,7 @@
                 ]
               },
               "mint_extensions": true,
-              "mpl_core_info": {
+              "tpl_core_info": {
                 "type": [
                   "object",
                   "null"
@@ -1760,7 +1760,7 @@
                     ]
                   },
                   "mint_extensions": true,
-                  "mpl_core_info": {
+                  "tpl_core_info": {
                     "type": [
                       "object",
                       "null"
@@ -2470,7 +2470,7 @@
                     ]
                   },
                   "mint_extensions": true,
-                  "mpl_core_info": {
+                  "tpl_core_info": {
                     "type": [
                       "object",
                       "null"
@@ -3182,7 +3182,7 @@
                     ]
                   },
                   "mint_extensions": true,
-                  "mpl_core_info": {
+                  "tpl_core_info": {
                     "type": [
                       "object",
                       "null"
@@ -3888,7 +3888,7 @@
                     ]
                   },
                   "mint_extensions": true,
-                  "mpl_core_info": {
+                  "tpl_core_info": {
                     "type": [
                       "object",
                       "null"
@@ -4770,7 +4770,7 @@
                     ]
                   },
                   "mint_extensions": true,
-                  "mpl_core_info": {
+                  "tpl_core_info": {
                     "type": [
                       "object",
                       "null"

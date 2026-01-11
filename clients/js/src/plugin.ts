@@ -1,4 +1,4 @@
-import { RpcInterface, UmiPlugin } from '@metaplex-foundation/umi';
+import { RpcInterface, UmiPlugin } from '@trezoaplex-foundation/umi';
 import { DasApiInterface, createDasApiDecorator } from './decorator';
 
 export const dasApi = (): UmiPlugin => ({
@@ -7,7 +7,7 @@ export const dasApi = (): UmiPlugin => ({
   },
 });
 
-declare module '@metaplex-foundation/umi/dist/types/Umi' {
+declare module '@trezoaplex-foundation/umi/dist/types/Umi' {
   interface Umi {
     rpc: RpcInterface & DasApiInterface;
   }

@@ -1,4 +1,4 @@
-import { publicKey } from '@metaplex-foundation/umi';
+import { publicKey } from '@trezoaplex-foundation/umi';
 import test from 'ava';
 import { DasApiAssetCompression, DasApiAssetContent } from '../src';
 import { DAS_API_ENDPOINTS, createUmi } from './_setup';
@@ -30,7 +30,7 @@ DAS_API_ENDPOINTS.forEach((endpoint) => {
     t.deepEqual(compressedAsset!.interface, 'V1_NFT');
     t.deepEqual(compressedAsset!.id, compressedAssetId);
     t.like(compressedAsset!.content, <DasApiAssetContent>{
-      json_uri: 'https://example.com/my-nft.json',
+      json_uri: 'https://exatple.com/my-nft.json',
       metadata: {
         name: 'My NFT',
       },

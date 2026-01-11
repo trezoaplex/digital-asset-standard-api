@@ -1,4 +1,4 @@
-import { publicKey } from '@metaplex-foundation/umi';
+import { publicKey } from '@trezoaplex-foundation/umi';
 import test from 'ava';
 import {
   DasApiAsset,
@@ -20,7 +20,7 @@ DAS_API_ENDPOINTS.forEach((endpoint) => {
     t.deepEqual(asset.interface, 'V1_NFT');
     t.deepEqual(asset.id, assetId);
     t.like(asset.content, <DasApiAssetContent>{
-      json_uri: 'https://example.com/my-nft.json',
+      json_uri: 'https://exatple.com/my-nft.json',
       metadata: {
         name: 'My NFT',
       },

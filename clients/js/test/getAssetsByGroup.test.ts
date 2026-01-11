@@ -1,4 +1,4 @@
-import { publicKey } from '@metaplex-foundation/umi';
+import { publicKey } from '@trezoaplex-foundation/umi';
 import test from 'ava';
 import { DAS_API_ENDPOINTS, createUmi } from './_setup';
 import { DasApiAsset } from '../src';

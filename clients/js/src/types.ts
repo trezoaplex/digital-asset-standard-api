@@ -1,4 +1,4 @@
-import { Nullable, PublicKey } from '@metaplex-foundation/umi';
+import { Nullable, PublicKey } from '@trezoaplex-foundation/umi';
 
 // ---------------------------------------- //
 // RPC input.                               //
@@ -307,8 +307,8 @@ export type DasApiAsset = {
 
 /**
  * Optional fields on an asset if the interface is for Core (i.e. interface is 'MplCoreAsset' or 'MplCoreCollection')
- * It is recommended to use the mpl-core-das package along with this one to convert the types
- * to be consistent with mpl-core (e.g. AssetV1)
+ * It is recommended to use the tpl-core-das package along with this one to convert the types
+ * to be consistent with tpl-core (e.g. AssetV1)
  */
 export type DasApiCoreAssetFields = {
   /**
@@ -322,19 +322,19 @@ export type DasApiCoreAssetFields = {
   /**
    * Plugins on the asset/collection that were unknown at the time of indexing.
    * Contact your DAS provider to update their core indexing version if this field is being populated.
-   * If you have an up-to-date version of mpl-core-das installed, that library will also try to deserialize the plugin
+   * If you have an up-to-date version of tpl-core-das installed, that library will also try to deserialize the plugin
    */
   unknown_plugins?: Record<string, any>[];
   /**
    * External plugin adapters on the asset/collection that were unknown at the time of indexing.
    * Contact your DAS provider to update their core indexing version if this field is being populated.
-   * If you have an up-to-date version of mpl-core-das installed, that library will also try to deserialize the plugin
+   * If you have an up-to-date version of tpl-core-das installed, that library will also try to deserialize the plugin
    */
   unknown_external_plugins?: Record<string, any>[];
   /**
    * Additional fields that are indexed for Core assets or collections
    */
-  mpl_core_info?: {
+  tpl_core_info?: {
     /**
      * Number of assets minted to this collection
      * Only applicable for collections

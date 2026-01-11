@@ -9,13 +9,13 @@ devDependencies:
   '@ava/typescript':
     specifier: ^5.0.0
     version: 5.0.0
-  '@metaplex-foundation/umi':
+  '@trezoaplex-foundation/umi':
     specifier: ^1.2.0
     version: 1.2.0
-  '@metaplex-foundation/umi-bundle-tests':
+  '@trezoaplex-foundation/umi-bundle-tests':
     specifier: ^1.0.0
-    version: 1.0.0(@metaplex-foundation/umi@1.2.0)(@solana/web3.js@1.98.0)
-  '@solana/web3.js':
+    version: 1.0.0(@trezoaplex-foundation/umi@1.2.0)(@trezoa/web3.js@1.98.0)
+  '@trezoa/web3.js':
     specifier: ^1.73.0
     version: 1.98.0
   '@types/node':
@@ -232,159 +232,159 @@ packages:
       - supports-color
     dev: true
 
-  /@metaplex-foundation/umi-bundle-tests@1.0.0(@metaplex-foundation/umi@1.2.0)(@solana/web3.js@1.98.0):
+  /@trezoaplex-foundation/umi-bundle-tests@1.0.0(@trezoaplex-foundation/umi@1.2.0)(@trezoa/web3.js@1.98.0):
     resolution: {integrity: sha512-i8TvokPZE76YjOI/9ZHnKnRJue9WsrxefUifGWBVUneAIfEmhWrV5UzGNN7Sv+lTK+64NPKH7EuCwdi45LK6UA==}
     peerDependencies:
-      '@metaplex-foundation/umi': ^1.0.0
-      '@solana/web3.js': ^1.72.0
+      '@trezoaplex-foundation/umi': ^1.0.0
+      '@trezoa/web3.js': ^1.72.0
     dependencies:
-      '@metaplex-foundation/umi': 1.2.0
-      '@metaplex-foundation/umi-eddsa-web3js': 1.0.0(@metaplex-foundation/umi@1.2.0)(@solana/web3.js@1.98.0)
-      '@metaplex-foundation/umi-http-fetch': 1.0.0(@metaplex-foundation/umi@1.2.0)
-      '@metaplex-foundation/umi-program-repository': 1.0.0(@metaplex-foundation/umi@1.2.0)
-      '@metaplex-foundation/umi-rpc-web3js': 1.2.0(@metaplex-foundation/umi@1.2.0)(@solana/web3.js@1.98.0)
-      '@metaplex-foundation/umi-serializer-data-view': 1.0.0(@metaplex-foundation/umi@1.2.0)
-      '@metaplex-foundation/umi-storage-mock': 1.0.0(@metaplex-foundation/umi@1.2.0)
-      '@metaplex-foundation/umi-transaction-factory-web3js': 1.0.0(@metaplex-foundation/umi@1.2.0)(@solana/web3.js@1.98.0)
-      '@solana/web3.js': 1.98.0
+      '@trezoaplex-foundation/umi': 1.2.0
+      '@trezoaplex-foundation/umi-eddsa-web3js': 1.0.0(@trezoaplex-foundation/umi@1.2.0)(@trezoa/web3.js@1.98.0)
+      '@trezoaplex-foundation/umi-http-fetch': 1.0.0(@trezoaplex-foundation/umi@1.2.0)
+      '@trezoaplex-foundation/umi-program-repository': 1.0.0(@trezoaplex-foundation/umi@1.2.0)
+      '@trezoaplex-foundation/umi-rpc-web3js': 1.2.0(@trezoaplex-foundation/umi@1.2.0)(@trezoa/web3.js@1.98.0)
+      '@trezoaplex-foundation/umi-serializer-data-view': 1.0.0(@trezoaplex-foundation/umi@1.2.0)
+      '@trezoaplex-foundation/umi-storage-mock': 1.0.0(@trezoaplex-foundation/umi@1.2.0)
+      '@trezoaplex-foundation/umi-transaction-factory-web3js': 1.0.0(@trezoaplex-foundation/umi@1.2.0)(@trezoa/web3.js@1.98.0)
+      '@trezoa/web3.js': 1.98.0
     transitivePeerDependencies:
       - encoding
     dev: true
 
-  /@metaplex-foundation/umi-eddsa-web3js@1.0.0(@metaplex-foundation/umi@1.2.0)(@solana/web3.js@1.98.0):
+  /@trezoaplex-foundation/umi-eddsa-web3js@1.0.0(@trezoaplex-foundation/umi@1.2.0)(@trezoa/web3.js@1.98.0):
     resolution: {integrity: sha512-mIdp65Fsi7bhFcDUFZxcThGQaMXQahMNGR46HkXUHglQtRxxYGLduT3XEq/aLPVZCW9mWfyK/M03AInwIAcJTw==}
     peerDependencies:
-      '@metaplex-foundation/umi': ^1.0.0
-      '@solana/web3.js': ^1.72.0
+      '@trezoaplex-foundation/umi': ^1.0.0
+      '@trezoa/web3.js': ^1.72.0
     dependencies:
-      '@metaplex-foundation/umi': 1.2.0
-      '@metaplex-foundation/umi-web3js-adapters': 1.0.0(@metaplex-foundation/umi@1.2.0)(@solana/web3.js@1.98.0)
+      '@trezoaplex-foundation/umi': 1.2.0
+      '@trezoaplex-foundation/umi-web3js-adapters': 1.0.0(@trezoaplex-foundation/umi@1.2.0)(@trezoa/web3.js@1.98.0)
       '@noble/curves': 1.8.1
-      '@soceanfi/solana-cli-config': 0.2.0(@solana/web3.js@1.98.0)
-      '@solana/web3.js': 1.98.0
+      '@soceanfi/trezoa-cli-config': 0.2.0(@trezoa/web3.js@1.98.0)
+      '@trezoa/web3.js': 1.98.0
     dev: true
 
-  /@metaplex-foundation/umi-http-fetch@1.0.0(@metaplex-foundation/umi@1.2.0):
+  /@trezoaplex-foundation/umi-http-fetch@1.0.0(@trezoaplex-foundation/umi@1.2.0):
     resolution: {integrity: sha512-yZbAcuxMOdSSFhvltWIMescBAuf4ddeYjK4LABbTXWKhZFTliYdSSMmViLArbO6lBJAekKhyNbIdM/uH6KhE/w==}
     peerDependencies:
-      '@metaplex-foundation/umi': ^1.0.0
+      '@trezoaplex-foundation/umi': ^1.0.0
     dependencies:
-      '@metaplex-foundation/umi': 1.2.0
+      '@trezoaplex-foundation/umi': 1.2.0
       node-fetch: 2.7.0
     transitivePeerDependencies:
       - encoding
     dev: true
 
-  /@metaplex-foundation/umi-options@1.2.0:
+  /@trezoaplex-foundation/umi-options@1.2.0:
     resolution: {integrity: sha512-dNEfhDg9PUoosU46SnmB8PzdhgAF7qJ0RUkn5keLKU2s0Xy2DKZVtdaELTfMZZckhaDvOzRTKdphTRrEwIjbyw==}
     dev: true
 
-  /@metaplex-foundation/umi-program-repository@1.0.0(@metaplex-foundation/umi@1.2.0):
+  /@trezoaplex-foundation/umi-program-repository@1.0.0(@trezoaplex-foundation/umi@1.2.0):
     resolution: {integrity: sha512-kw1u/Dv7p4olyM1am0FbPvjPWbgoHDBI/cS7Dl0h0PFqlBq9I4JHZmpd53+C4P7lFZtWEcDWKEgmdqAsCja40Q==}
     peerDependencies:
-      '@metaplex-foundation/umi': ^1.0.0
+      '@trezoaplex-foundation/umi': ^1.0.0
     dependencies:
-      '@metaplex-foundation/umi': 1.2.0
+      '@trezoaplex-foundation/umi': 1.2.0
     dev: true
 
-  /@metaplex-foundation/umi-public-keys@1.2.0:
+  /@trezoaplex-foundation/umi-public-keys@1.2.0:
     resolution: {integrity: sha512-UZISKLcrsAQ3M17JCkNIXtacoKHpSNEgXHGcxyJp7zfJkdLDq5Qlvd7KeyZoYC7A7XuA3lAlVY14qhhIwC5p5w==}
     dependencies:
-      '@metaplex-foundation/umi-serializers-encodings': 1.2.0
+      '@trezoaplex-foundation/umi-serializers-encodings': 1.2.0
     dev: true
 
-  /@metaplex-foundation/umi-rpc-web3js@1.2.0(@metaplex-foundation/umi@1.2.0)(@solana/web3.js@1.98.0):
+  /@trezoaplex-foundation/umi-rpc-web3js@1.2.0(@trezoaplex-foundation/umi@1.2.0)(@trezoa/web3.js@1.98.0):
     resolution: {integrity: sha512-nMWJA/v8gnhA3D2iBHSHWyS02YAL9zIhE8gxWufk56GY1fTo/jBp8HQrxI4PZH0E8A1fGnBZSU0SkL4lRm7Ljw==}
     peerDependencies:
-      '@metaplex-foundation/umi': ^1.2.0
-      '@solana/web3.js': ^1.72.0
+      '@trezoaplex-foundation/umi': ^1.2.0
+      '@trezoa/web3.js': ^1.72.0
     dependencies:
-      '@metaplex-foundation/umi': 1.2.0
-      '@metaplex-foundation/umi-web3js-adapters': 1.2.0(@metaplex-foundation/umi@1.2.0)(@solana/web3.js@1.98.0)
-      '@solana/web3.js': 1.98.0
+      '@trezoaplex-foundation/umi': 1.2.0
+      '@trezoaplex-foundation/umi-web3js-adapters': 1.2.0(@trezoaplex-foundation/umi@1.2.0)(@trezoa/web3.js@1.98.0)
+      '@trezoa/web3.js': 1.98.0
     dev: true
 
-  /@metaplex-foundation/umi-serializer-data-view@1.0.0(@metaplex-foundation/umi@1.2.0):
+  /@trezoaplex-foundation/umi-serializer-data-view@1.0.0(@trezoaplex-foundation/umi@1.2.0):
     resolution: {integrity: sha512-LSn0uZiBC+qJrsaY98lIPFnMLDqlXlcJt0TZJhBKZNPIBLdSwvcU60ABloycxafR+dzpM0vzne0JXNVaKf3Cug==}
     peerDependencies:
-      '@metaplex-foundation/umi': ^1.0.0
+      '@trezoaplex-foundation/umi': ^1.0.0
     dependencies:
-      '@metaplex-foundation/umi': 1.2.0
+      '@trezoaplex-foundation/umi': 1.2.0
     dev: true
 
-  /@metaplex-foundation/umi-serializers-core@1.2.0:
+  /@trezoaplex-foundation/umi-serializers-core@1.2.0:
     resolution: {integrity: sha512-9scqhjkjW8tJ+/q1veh73jQjo9vvgTN5iN4OfOYFMtFVTT8/y2AVxGmniV/DbQC5wIgx7WTZkAnJmqOMs2904Q==}
     dev: true
 
-  /@metaplex-foundation/umi-serializers-encodings@1.2.0:
+  /@trezoaplex-foundation/umi-serializers-encodings@1.2.0:
     resolution: {integrity: sha512-Yo3TPI9ei8Z5eTJ1UeT12+pYaQ1zMSn57/M/3r4WAOTFtTCOuKsDRKg8eBQCpBuffH8yGUbRs0poy1n25IzeNg==}
     dependencies:
-      '@metaplex-foundation/umi-serializers-core': 1.2.0
+      '@trezoaplex-foundation/umi-serializers-core': 1.2.0
     dev: true
 
-  /@metaplex-foundation/umi-serializers-numbers@1.2.0:
+  /@trezoaplex-foundation/umi-serializers-numbers@1.2.0:
     resolution: {integrity: sha512-ZBVb498GHYlfB+1JzOcczJ1LrCYWr0IiiXjeEAf+64mSSp3IFwK7D3rjL6RZ05bjxBzuWDJVRzI+mFVFC9UgtQ==}
     dependencies:
-      '@metaplex-foundation/umi-serializers-core': 1.2.0
+      '@trezoaplex-foundation/umi-serializers-core': 1.2.0
     dev: true
 
-  /@metaplex-foundation/umi-serializers@1.2.0:
+  /@trezoaplex-foundation/umi-serializers@1.2.0:
     resolution: {integrity: sha512-7ivgqVP6ZouN13EBN5aMirjoX2x0Ja7IuzrBeIa8YYrxGcy7YQp+fUj4YCPtMClzsETgJ5jL8EZnZPpZX4dxaQ==}
     dependencies:
-      '@metaplex-foundation/umi-options': 1.2.0
-      '@metaplex-foundation/umi-public-keys': 1.2.0
-      '@metaplex-foundation/umi-serializers-core': 1.2.0
-      '@metaplex-foundation/umi-serializers-encodings': 1.2.0
-      '@metaplex-foundation/umi-serializers-numbers': 1.2.0
+      '@trezoaplex-foundation/umi-options': 1.2.0
+      '@trezoaplex-foundation/umi-public-keys': 1.2.0
+      '@trezoaplex-foundation/umi-serializers-core': 1.2.0
+      '@trezoaplex-foundation/umi-serializers-encodings': 1.2.0
+      '@trezoaplex-foundation/umi-serializers-numbers': 1.2.0
     dev: true
 
-  /@metaplex-foundation/umi-storage-mock@1.0.0(@metaplex-foundation/umi@1.2.0):
+  /@trezoaplex-foundation/umi-storage-mock@1.0.0(@trezoaplex-foundation/umi@1.2.0):
     resolution: {integrity: sha512-wm7P9xay25e2bYANMM7wLQCtRVRW2Jqnih+I0TbnqTHktX7Nsf2EMJJogJEu0MqxR3UEp9NrJcvi2XPPL58wwA==}
     peerDependencies:
-      '@metaplex-foundation/umi': ^1.0.0
+      '@trezoaplex-foundation/umi': ^1.0.0
     dependencies:
-      '@metaplex-foundation/umi': 1.2.0
+      '@trezoaplex-foundation/umi': 1.2.0
     dev: true
 
-  /@metaplex-foundation/umi-transaction-factory-web3js@1.0.0(@metaplex-foundation/umi@1.2.0)(@solana/web3.js@1.98.0):
+  /@trezoaplex-foundation/umi-transaction-factory-web3js@1.0.0(@trezoaplex-foundation/umi@1.2.0)(@trezoa/web3.js@1.98.0):
     resolution: {integrity: sha512-VyHo6gTElAFCOpA87bQJE2nvEqOV8c72dGIlb/qAJAF85kca1Pw7jh6YFVFaZMOKNXFpFrbHofgS+uNQZRYXRg==}
     peerDependencies:
-      '@metaplex-foundation/umi': ^1.0.0
-      '@solana/web3.js': ^1.72.0
+      '@trezoaplex-foundation/umi': ^1.0.0
+      '@trezoa/web3.js': ^1.72.0
     dependencies:
-      '@metaplex-foundation/umi': 1.2.0
-      '@metaplex-foundation/umi-web3js-adapters': 1.0.0(@metaplex-foundation/umi@1.2.0)(@solana/web3.js@1.98.0)
-      '@solana/web3.js': 1.98.0
+      '@trezoaplex-foundation/umi': 1.2.0
+      '@trezoaplex-foundation/umi-web3js-adapters': 1.0.0(@trezoaplex-foundation/umi@1.2.0)(@trezoa/web3.js@1.98.0)
+      '@trezoa/web3.js': 1.98.0
     dev: true
 
-  /@metaplex-foundation/umi-web3js-adapters@1.0.0(@metaplex-foundation/umi@1.2.0)(@solana/web3.js@1.98.0):
+  /@trezoaplex-foundation/umi-web3js-adapters@1.0.0(@trezoaplex-foundation/umi@1.2.0)(@trezoa/web3.js@1.98.0):
     resolution: {integrity: sha512-daAuxorWSwF3cOWz9UjlYKlgGVM6eTw7cbLKyj8Sk90umxv5sfMZR5CjmaILHsXz5uaYIcjoivabSngucp4xNA==}
     peerDependencies:
-      '@metaplex-foundation/umi': ^1.0.0
-      '@solana/web3.js': ^1.72.0
+      '@trezoaplex-foundation/umi': ^1.0.0
+      '@trezoa/web3.js': ^1.72.0
     dependencies:
-      '@metaplex-foundation/umi': 1.2.0
-      '@solana/web3.js': 1.98.0
+      '@trezoaplex-foundation/umi': 1.2.0
+      '@trezoa/web3.js': 1.98.0
       buffer: 6.0.3
     dev: true
 
-  /@metaplex-foundation/umi-web3js-adapters@1.2.0(@metaplex-foundation/umi@1.2.0)(@solana/web3.js@1.98.0):
+  /@trezoaplex-foundation/umi-web3js-adapters@1.2.0(@trezoaplex-foundation/umi@1.2.0)(@trezoa/web3.js@1.98.0):
     resolution: {integrity: sha512-kKfsva8aoHTZXHbet6U/dV/va+hSFoVpqLiKFoUg3HV2Cp5IgdLXo2PH4/iN6AlE+S+a0S3+jt/7gat2rsskuw==}
     peerDependencies:
-      '@metaplex-foundation/umi': ^1.2.0
-      '@solana/web3.js': ^1.72.0
+      '@trezoaplex-foundation/umi': ^1.2.0
+      '@trezoa/web3.js': ^1.72.0
     dependencies:
-      '@metaplex-foundation/umi': 1.2.0
-      '@solana/web3.js': 1.98.0
+      '@trezoaplex-foundation/umi': 1.2.0
+      '@trezoa/web3.js': 1.98.0
       buffer: 6.0.3
     dev: true
 
-  /@metaplex-foundation/umi@1.2.0:
+  /@trezoaplex-foundation/umi@1.2.0:
     resolution: {integrity: sha512-SIcDO8O9gRYL2C5ntsedVfpRBICK7ZoMB5ap8P5N2TEJ/QC205UxDzhdQsImdWQG1DQ7XJsDXWiiFzccpFZcSg==}
     dependencies:
-      '@metaplex-foundation/umi-options': 1.2.0
-      '@metaplex-foundation/umi-public-keys': 1.2.0
-      '@metaplex-foundation/umi-serializers': 1.2.0
+      '@trezoaplex-foundation/umi-options': 1.2.0
+      '@trezoaplex-foundation/umi-public-keys': 1.2.0
+      '@trezoaplex-foundation/umi-serializers': 1.2.0
     dev: true
 
   /@noble/curves@1.8.1:
@@ -454,30 +454,30 @@ packages:
     engines: {node: '>=18'}
     dev: true
 
-  /@soceanfi/solana-cli-config@0.2.0(@solana/web3.js@1.98.0):
+  /@soceanfi/trezoa-cli-config@0.2.0(@trezoa/web3.js@1.98.0):
     resolution: {integrity: sha512-te44VYk+a5NpYu3Cek6wGo+Lou8zT5DUCos3FA6spr/WBfXb4L1SsmOtxgDCB9GRIuBQJgwDFcydAC+G9oL2PQ==}
     hasBin: true
     peerDependencies:
-      '@solana/web3.js': ^1
+      '@trezoa/web3.js': ^1
     dependencies:
-      '@solana/web3.js': 1.98.0
+      '@trezoa/web3.js': 1.98.0
       yaml: 2.7.0
     dev: true
 
-  /@solana/buffer-layout@4.0.1:
+  /@trezoa/buffer-layout@4.0.1:
     resolution: {integrity: sha512-E1ImOIAD1tBZFRdjeM4/pzTiTApC0AOBGwyAMS4fwIodCWArzJ3DWdoh8cKxeFM2fElkxBh2Aqts1BPC373rHA==}
     engines: {node: '>=5.10'}
     dependencies:
       buffer: 6.0.3
     dev: true
 
-  /@solana/web3.js@1.98.0:
+  /@trezoa/web3.js@1.98.0:
     resolution: {integrity: sha512-nz3Q5OeyGFpFCR+erX2f6JPt3sKhzhYcSycBCSPkWjzSVDh/Rr1FqTVMRe58FKO16/ivTUcuJjeS5MyBvpkbzA==}
     dependencies:
       '@babel/runtime': 7.26.7
       '@noble/curves': 1.8.1
       '@noble/hashes': 1.7.1
-      '@solana/buffer-layout': 4.0.1
+      '@trezoa/buffer-layout': 4.0.1
       agentkeepalive: 4.6.0
       bigint-buffer: 1.1.5
       bn.js: 5.2.1
@@ -2388,7 +2388,7 @@ packages:
       to-regex-range: 5.0.1
     dev: true
 
-  /find-up-simple@1.0.0:
+  /find-up-sitple@1.0.0:
     resolution: {integrity: sha512-q7Us7kcjj2VMePAa02hDAF6d+MzsdsAWEwYyOpwUtlerRBkOEPBCRZrAV4XfcSN8fHAgaD0hP7miwoay6DCprw==}
     engines: {node: '>=18'}
     dev: true
@@ -3529,7 +3529,7 @@ packages:
     resolution: {integrity: sha512-GYTTew2slBcYdvRHqjhwaaydVMvn/qrGC323+nKclYioNSLTDUM/lGgtGTgyHVtYcozb+XkE8CNhwcraOmZ9Mg==}
     engines: {node: '>=18'}
     dependencies:
-      find-up-simple: 1.0.0
+      find-up-sitple: 1.0.0
       load-json-file: 7.0.1
     dev: true
 
@@ -3751,7 +3751,7 @@ packages:
     dev: true
 
   /require-from-string@2.0.2:
-    resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
+    resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbtplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
     engines: {node: '>=0.10.0'}
     dev: true
 

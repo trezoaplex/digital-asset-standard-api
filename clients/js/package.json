@@ -1,7 +1,7 @@
 {
-    "name": "@metaplex-foundation/digital-asset-standard-api",
+    "name": "@trezoaplex-foundation/digital-asset-standard-api",
     "version": "2.0.0",
-    "description": "Open-source specification for interacting with digital assets on Solana",
+    "description": "Open-source specification for interacting with digital assets on Trezoa",
     "main": "dist/src/index.js",
     "types": "dist/src/index.d.ts",
     "scripts": {
@@ -23,21 +23,21 @@
     "keywords": [
         "nft",
         "metaplex",
-        "solana",
+        "trezoa",
         "blockchain"
     ],
-    "homepage": "https://metaplex.com",
+    "homepage": "https://trezoaplex.com",
     "repository": "https://github.com/metaplex-foundation/digital-asset-standard-api.git",
-    "author": "Metaplex Maintainers <contact@metaplex.com>",
+    "author": "Trezoaplex Maintainers <contact@trezoaplex.com>",
     "license": "Apache-2.0",
     "peerDependencies": {
-        "@metaplex-foundation/umi": ">= 0.8.2 <= 1"
+        "@trezoaplex-foundation/umi": ">= 0.8.2 <= 1"
     },
     "devDependencies": {
         "@ava/typescript": "^5.0.0",
-        "@metaplex-foundation/umi": "^1.2.0",
-        "@metaplex-foundation/umi-bundle-tests": "^1.0.0",
-        "@solana/web3.js": "^1.73.0",
+        "@trezoaplex-foundation/umi": "^1.2.0",
+        "@trezoaplex-foundation/umi-bundle-tests": "^1.0.0",
+        "@trezoa/web3.js": "^1.73.0",
         "@types/node": "^22.12.0",
         "@typescript-eslint/eslint-plugin": "^5.0.0",
         "@typescript-eslint/parser": "^5.46.1",

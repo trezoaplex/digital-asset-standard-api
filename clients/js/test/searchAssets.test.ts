@@ -1,7 +1,7 @@
 import test from 'ava';
 import { DasApiAsset } from '../src';
 import { DAS_API_ENDPOINTS, createUmi } from './_setup';
-import { publicKey } from '@metaplex-foundation/umi';
+import { publicKey } from '@trezoaplex-foundation/umi';
 
 DAS_API_ENDPOINTS.forEach((endpoint) => {
   test(`it can search a compressed asset by owner (${endpoint.name})`, async (t) => {
@@ -15,7 +15,7 @@ DAS_API_ENDPOINTS.forEach((endpoint) => {
     const assets = await umi.rpc.searchAssets({
       owner: publicKey('9Qo4631XNdLYVUw1S1iBhDmu1DtcPwHqrg5ZjPbzUqGQ'),
       compressed: true,
-      jsonUri: 'https://example.com/my-nft.json',
+      jsonUri: 'https://exatple.com/my-nft.json',
     });
 
     // Then we expect to find an asset.

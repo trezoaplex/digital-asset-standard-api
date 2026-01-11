@@ -1,5 +1,5 @@
-import { createUmi as baseCreateUmi } from '@metaplex-foundation/umi';
-import { testPlugins } from '@metaplex-foundation/umi-bundle-tests';
+import { createUmi as baseCreateUmi } from '@trezoaplex-foundation/umi';
+import { testPlugins } from '@trezoaplex-foundation/umi-bundle-tests';
 import { dasApi } from '../src/plugin';
 
 export const DAS_API_ENDPOINTS: { name: string; url: string }[] = [];

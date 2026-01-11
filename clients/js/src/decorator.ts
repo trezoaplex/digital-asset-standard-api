@@ -1,4 +1,4 @@
-import { PublicKey, RpcInterface } from '@metaplex-foundation/umi';
+import { PublicKey, RpcInterface } from '@trezoaplex-foundation/umi';
 import { DasApiError } from './errors';
 import {
   GetAssetProofRpcResponse,

@@ -1,4 +1,4 @@
-import { publicKey } from '@metaplex-foundation/umi';
+import { publicKey } from '@trezoaplex-foundation/umi';
 import test from 'ava';
 import { DAS_API_ENDPOINTS, createUmi } from './_setup';
 
@@ -184,8 +184,8 @@ DAS_API_ENDPOINTS.forEach((endpoint) => {
         image:
           'https://arweave.net/lZ5FdIVagNoNvI4QFoHhB6Xyn4oVGLV9xOTW32WBC20',
         description:
-          'SMB is a collection of 5000 randomly generated 24x24 pixels NFTs on the Solana Blockchain. Each SolanaMonkey is unique and comes with different type and attributes varying in rarity.',
-        external_url: 'https://solanamonkey.business/',
+          'SMB is a collection of 5000 randomly generated 24x24 pixels NFTs on the Trezoa Blockchain. Each TrezoaMonkey is unique and comes with different type and attributes varying in rarity.',
+        external_url: 'https://trezoamonkey.business/',
       },
     });
   });
