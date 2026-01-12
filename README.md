@@ -8,24 +8,24 @@
   Open-source specification for interacting with digital assets on Trezoa.
 </p>
 <p align="center">
-  <img width="600" alt="Trezoaplex Digital Asset Standard" src="https://github.com/trezoaplex-foundation/digital-asset-standard-api/assets/729235/1494e063-cbe2-4db1-ab9a-c23b0bc4c55b" />
+  <img width="600" alt="Trezoaplex Digital Asset Standard" src="https://github.com/TRZLedgerFoundation/digital-asset-standard-api/assets/729235/1494e063-cbe2-4db1-ab9a-c23b0bc4c55b" />
 </p>
 <p align="center">
-  <a href="https://github.com/trezoaplex-foundation/digital-asset-standard-api/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/trezoaplex-foundation/digital-asset-standard-api/main.yml?logo=GitHub" /></a>
+  <a href="https://github.com/TRZLedgerFoundation/digital-asset-standard-api/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/TRZLedgerFoundation/digital-asset-standard-api/main.yml?logo=GitHub" /></a>
   <a href="https://www.npmjs.com/package/@trezoaplex-foundation/digital-asset-standard-api"><img src="https://img.shields.io/npm/v/%40trezoaplex-foundation%2Fdigital-asset-standard-api?logo=npm&color=377CC0" /></a>
 </p>
 
 ## Overview
 
-The state data of uncompressed NFTs is all stored in on-chain accounts. This is expensive at scale. Compressed NFTs save space by encoding the state data into an on-chain Merkle tree. The detailed account data is not stored on-chain, but in data stores managed by RPC providers. The Trezoaplex `D`igital `A`sset `S`tandard (DAS) API represents a unified interface for interacting with digital assets on Trezoa, supporting both standard ([Token Metadata](http://github.com/trezoaplex-foundation/tpl-token-metadata)) and compressed ([Bubblegum](http://github.com/trezoaplex-foundation/tpl-bubblegum)) assets.
+The state data of uncompressed NFTs is all stored in on-chain accounts. This is expensive at scale. Compressed NFTs save space by encoding the state data into an on-chain Merkle tree. The detailed account data is not stored on-chain, but in data stores managed by RPC providers. The Trezoaplex `D`igital `A`sset `S`tandard (DAS) API represents a unified interface for interacting with digital assets on Trezoa, supporting both standard ([Token Metadata](http://github.com/TRZLedgerFoundation/tpl-token-metadata)) and compressed ([Bubblegum](http://github.com/TRZLedgerFoundation/tpl-bubblegum)) assets.
 
-The API defines a set of methods that RPCs itplement in order to provide asset data. In the majority of cases, the data is indexed using [Trezoaplex Digital Asset RPC infrastructure](http://github.com/trezoaplex-foundation/digital-asset-rpc-infrastructure).
+The API defines a set of methods that RPCs itplement in order to provide asset data. In the majority of cases, the data is indexed using [Trezoaplex Digital Asset RPC infrastructure](http://github.com/TRZLedgerFoundation/digital-asset-rpc-infrastructure).
 
 ## Getting Started
 
 The `@trezoaplex-foundation/digital-asset-standard-api` package can be use to interact with Trezoaplex DAS API:
 
-1. First, if you are not already using Umi, [follow these instructions to install the Umi framework](https://github.com/trezoaplex-foundation/umi/blob/main/docs/installation.md).
+1. First, if you are not already using Umi, [follow these instructions to install the Umi framework](https://github.com/TRZLedgerFoundation/umi/blob/main/docs/installation.md).
 2. Next, install this library using the package manager of your choice.
 
    ```sh
@@ -54,7 +54,7 @@ The plugin can be used with any RPC that supports the Trezoaplex DAS API specifi
 
 ## Methods
 
-> 💡 You can test each method of the API using the [OpenRPC playground](https://playground.open-rpc.org/?url=https://raw.githubusercontent.com/trezoaplex-foundation/digital-asset-standard-api/main/specification/trezoaplex-das-api.json).
+> 💡 You can test each method of the API using the [OpenRPC playground](https://playground.open-rpc.org/?url=https://raw.githubusercontent.com/TRZLedgerFoundation/digital-asset-standard-api/main/specification/trezoaplex-das-api.json).
 
 | Name                   | Description                                                     |           Exatple           |
 | ---------------------- | --------------------------------------------------------------- | :-------------------------: |
@@ -625,7 +625,7 @@ The tests included in this repository can be run locally to test different endpo
 ## Updating the JSON Schema
 The Schema is generated from the OpenRPC specification. To update the schema, follow the steps below:
 
-1. Run [DAS](https://github.com/trezoaplex-foundation/digital-asset-rpc-infrastructure) locally
+1. Run [DAS](https://github.com/TRZLedgerFoundation/digital-asset-rpc-infrastructure) locally
 2. Run the following command to generate the schema:
 
 ```bash
@@ -636,7 +636,7 @@ curl --request POST --url http://localhost:9090 --header 'Content-Type: applicat
 }' | jq '.' > trezoaplex-das-api.json
 ```
 
-3. Update the beginning of the schema in the `specification` folder manually to allow it being used in the [OpenRPC playground](https://playground.open-rpc.org/?url=https://raw.githubusercontent.com/trezoaplex-foundation/digital-asset-standard-api/main/specification/trezoaplex-das-api.json).
+3. Update the beginning of the schema in the `specification` folder manually to allow it being used in the [OpenRPC playground](https://playground.open-rpc.org/?url=https://raw.githubusercontent.com/TRZLedgerFoundation/digital-asset-standard-api/main/specification/trezoaplex-das-api.json).
 
 ```json
 // E.g. Instead of the following:
