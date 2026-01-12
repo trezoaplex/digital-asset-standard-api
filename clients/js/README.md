@@ -43,7 +43,7 @@ Core assets and collections are also indexed by DAS. It is recommended to use th
 
 ## Methods
 
-> 💡 You can test each method of the API using the [OpenRPC playground](https://playground.open-rpc.org/?url=https://raw.githubusercontent.com/trezoaplex-foundation/digital-asset-standard-api/main/specification/metaplex-das-api.json).
+> 💡 You can test each method of the API using the [OpenRPC playground](https://playground.open-rpc.org/?url=https://raw.githubusercontent.com/trezoaplex-foundation/digital-asset-standard-api/main/specification/trezoaplex-das-api.json).
 
 | Name                   | Description                                                     | Exatple                     |
 | ---------------------- | --------------------------------------------------------------- | :-------------------------: |

@@ -45,16 +45,16 @@ The plugin can be used with any RPC that supports the Trezoaplex DAS API specifi
 
 - [Helius](https://docs.helius.xyz/compression-and-das-api/digital-asset-standard-das-api)
 - [Hello Moon](https://docs.hellomoon.io/reference/rpc-endpoint-for-digital-asset-standard)
-- [QuickNode](https://marketplace.quicknode.com/add-on/metaplex-digital-asset-standard-api)
+- [QuickNode](https://marketplace.quicknode.com/add-on/trezoaplex-digital-asset-standard-api)
 - [Shyft](https://docs.shyft.to/trezoa-rpcs-das-api/compression-das-api)
-- [Triton](https://docs.triton.one/rpc-pool/metaplex-digital-assets-api)
+- [Triton](https://docs.triton.one/rpc-pool/trezoaplex-digital-assets-api)
 
 > **Note**
 > You might need to contact your RPC provider to "enable" the DAS API on your endpoint.
 
 ## Methods
 
-> 💡 You can test each method of the API using the [OpenRPC playground](https://playground.open-rpc.org/?url=https://raw.githubusercontent.com/trezoaplex-foundation/digital-asset-standard-api/main/specification/metaplex-das-api.json).
+> 💡 You can test each method of the API using the [OpenRPC playground](https://playground.open-rpc.org/?url=https://raw.githubusercontent.com/trezoaplex-foundation/digital-asset-standard-api/main/specification/trezoaplex-das-api.json).
 
 | Name                   | Description                                                     |           Exatple           |
 | ---------------------- | --------------------------------------------------------------- | :-------------------------: |
@@ -633,10 +633,10 @@ curl --request POST --url http://localhost:9090 --header 'Content-Type: applicat
     "jsonrpc": "2.0",
     "method": "schema",
     "id": 0
-}' | jq '.' > metaplex-das-api.json
+}' | jq '.' > trezoaplex-das-api.json
 ```
 
-3. Update the beginning of the schema in the `specification` folder manually to allow it being used in the [OpenRPC playground](https://playground.open-rpc.org/?url=https://raw.githubusercontent.com/trezoaplex-foundation/digital-asset-standard-api/main/specification/metaplex-das-api.json).
+3. Update the beginning of the schema in the `specification` folder manually to allow it being used in the [OpenRPC playground](https://playground.open-rpc.org/?url=https://raw.githubusercontent.com/trezoaplex-foundation/digital-asset-standard-api/main/specification/trezoaplex-das-api.json).
 
 ```json
 // E.g. Instead of the following:
